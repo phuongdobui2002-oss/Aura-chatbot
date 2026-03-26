@@ -1,0 +1,7 @@
+{
+  "name": "AuraAI - English Tutor",
+  "description": "An advanced AI-powered English tutor with dual modes: Friendly Conversation for casual learning and IELTS Examiner for professional assessment and band-scoring.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
